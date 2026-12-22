@@ -1,0 +1,13 @@
+settings:
+  scan-on-start: true
+  scan-interval-seconds: 0
+  generate-report: true
+paths:
+  # Relative to the server root. Put Java packs or exported plugin packs here for inventory scanning.
+  imports: plugins/CrynaArmorBridge/imports
+  output: plugins/CrynaArmorBridge/output
+integrations:
+  geyser-plugin-detection: true
+  itemsadder-detection: true
+  oraxen-detection: true
+  nexo-detection: true

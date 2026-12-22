@@ -1,0 +1,15 @@
+name: CrynaArmorBridge
+version: 1.0.0
+main: com.cryna.armorbridge.CrynaArmorBridge
+api-version: '26.4'
+author: Cryna
+description: Bedrock compatibility scanner and pack bridge foundation for Java custom content.
+commands:
+  crynaarmorbridge:
+    description: CrynaArmorBridge management command
+    aliases: [cab, crynaab]
+    usage: /cab <scan|status|reload>
+permissions:
+  crynaarmorbridge.admin:
+    description: Allows managing CrynaArmorBridge
+    default: op

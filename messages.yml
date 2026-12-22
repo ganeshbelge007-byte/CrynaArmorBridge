@@ -1,0 +1,6 @@
+prefix: '<gradient:#38bdf8:#a78bfa><bold>CrynaArmorBridge</bold></gradient> <dark_gray>»</dark_gray> '
+no-permission: '<red>You do not have permission.'
+usage: '<yellow>Usage: /cab <scan|status|reload>'
+scan-start: '<gray>Scanning imported packs and integrations...'
+scan-done: '<green>Scan complete. Found <white>%files%</white> candidate files. Report: <white>%report%</white>'
+reloaded: '<green>Configuration reloaded.'
